@@ -1,0 +1,7 @@
+com\projectdiffer\model\CompareResponse$FileDiff.class
+com\projectdiffer\model\CompareResponse.class
+com\projectdiffer\service\CompareService$FileInfo.class
+com\projectdiffer\ServerApplication.class
+com\projectdiffer\model\CompareResponse$ItemStatus.class
+com\projectdiffer\api\CompareController.class
+com\projectdiffer\service\CompareService.class
